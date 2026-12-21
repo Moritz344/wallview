@@ -49,11 +49,6 @@
   -webkit-app-region: no-drag;
 }
 
-.menu img {
-  width: 17px;
-  height: 17px;
-}
-
 
 .options-right .menu.selected {
   background-color: var(--button-color);
