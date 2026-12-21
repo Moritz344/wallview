@@ -8,7 +8,15 @@
       <span class="loader"></span>
     </div>
   }
-  <img (load)="onLoad()" draggable="false" class="container-img" [class.loading]="isLoading()" [src]="path">
+  <img
+  (load)="onLoad()"
+  draggable="false"
+  class="container-img"
+  fetchpriority="high"
+  decoding="async"
+  [class.loading]="isLoading()"
+  [src]="path">
+
   @if (!isLoading()) {
   <div class="bottom-options">
     <span style="font-size: 20px;margin-top: 3px">{{ name }}</span>

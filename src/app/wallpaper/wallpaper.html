@@ -10,12 +10,23 @@
 <div class="container">
   @if (wallpapers().length > 0) {
   <div class="container-items">
-    @for (wallpaper of wallpapers(); track $index) {
+    @for (wallpaper of wallpapers(); track wallpaper) {
     <div class="container-item">
       @if (type == "wallhaven" ) {
-        <img draggable="false" (click)="onWallpaper(wallpaper)" [src]="wallpaper.thumbs.original">
+        <img
+        draggable="false"
+        loading="lazy"
+        decoding="async"
+        fetchpriority="low"
+        (click)="onWallpaper(wallpaper)"
+        [src]="wallpaper.thumbs.original">
       } @else {
-        <img draggable="false" (click)="onWallpaper(wallpaper)" [src]="wallpaper.path">
+        <img
+        draggable="false"
+        loading="lazy"
+        decoding="async"
+        fetchpriority="low"
+        (click)="onWallpaper(wallpaper)" [src]="wallpaper.path">
         <span class="wallpaper-name">{{ wallpaper.name }} </span>
       }
     </div>
