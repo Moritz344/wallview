@@ -32,11 +32,11 @@
   position: absolute;
   top: 70px;
   right: 16px;
-  background-color: var(--bg-elevated);
-  width: 40px;
+  background-color: transparent;
   height: 40px;
   z-index: 1000;
 }
+
 
 .right {
   display: flex;
@@ -90,12 +90,12 @@
 }
 
 .close:hover {
-  background-color: var(--hover-color);
+  cursor: pointer;
 }
 
 .close img {
-  width: 30px;
-  height: 30px;
+  width: 50px;
+  height: 50px;
 }
 
 .bottom-options {
